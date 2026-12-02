@@ -1,0 +1,35 @@
+# Youssef Cherkaoui
+
+> Youssef Cherkaoui is a fourth-year Computer Engineering student (BASc) at the University of Ottawa, graduating in May 2028 with a CGPA of 9.85/10. He builds data pipelines with Python and Spark, serves the data through backend services and REST APIs, and deploys them to the cloud (Microsoft Azure, AWS).
+
+- Website: https://youssefcherkaoui.com/
+- GitHub: https://github.com/Yorkchk
+- LinkedIn: https://www.linkedin.com/in/youssef-cherkaoui-8a85652a8/
+- Email: youssef_cherkaoui@hotmail.com
+- Resume (PDF): https://youssefcherkaoui.com/assets/resume/Youssef_Cherkaoui.pdf
+
+## Experience
+
+- **Kyndryl**, Data Consultant Intern (May 2026 – Dec 2026). Designed and built a Microsoft Azure evidence platform (DEMS) for the RCMP, and an appeals analysis pipeline for the Health Standards Organization (Python, SharePoint, Microsoft Graph API).
+- **MindBridge AI**, Software & Data Support Analyst (Jan 2026 – Apr 2026). Python and Pandas services that parse, validate and convert General Ledger datasets.
+- **Atos**, SAP Trainee (May 2025 – Aug 2025). SAP Ariba and SAP BTP procurement configuration and testing.
+- **Netopia**, Full Stack Developer (May 2024 – Jul 2024). REST APIs in Java and Spring Boot with MySQL.
+
+## Projects
+
+- [Bitcoin Data Platform](https://github.com/Yorkchk/Bitcoin-data-platform): an end-to-end data platform on Azure. It runs a medallion lakehouse on Azure Databricks (PySpark, Delta Lake), stores the data as a star schema in Azure SQL, and serves it through a FastAPI + Redis API and a React dashboard.
+- [SWISRA (MedRational)](https://github.com/Yorkchk/MedRational): a study app for medical students, with a Spring Boot API and a Kotlin/Jetpack Compose Android app ([Android source](https://github.com/Yorkchk/MedRational-Android)).
+- [PC Sur Mesure](https://github.com/Yorkchk/PC_sur_mesure_Mobile_app): a team-built Android app for ordering custom PCs (Java, Firebase).
+
+## Skills
+
+Python, Java, SQL, JavaScript, C/C++; FastAPI, Spring Boot, React; Apache Spark, PySpark, Delta Lake, Azure Databricks, Microsoft Fabric, Azure Data Factory; Microsoft Azure, AWS, Docker, Terraform, CI/CD; PostgreSQL, MySQL, Redis; Pandas, NumPy, XGBoost.
+
+## Certifications
+
+- Databricks Certified Associate Developer for Apache Spark
+- AWS Cloud Practitioner Essentials
+
+## Availability
+
+Open to internship and co-op opportunities for summer 2027 in software, data, cloud or machine learning.
